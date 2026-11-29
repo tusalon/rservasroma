@@ -113,7 +113,11 @@ ${CITA}
 ✨ Servicio: {servicio}
 👩‍🎨 Profesional: {profesional}
 
-Si no puedes asistir, avísanos por aquí. ¡Te esperamos! ✨`},{clave:"cumpleanos",para:"clienta",titulo:"Felicitación de cumpleaños",texto:"¡Feliz cumpleaños, {cliente}! 🎂 En {nombre_negocio} queremos celebrarlo contigo: {premio} {frase}"},{clave:"saludo",para:"clienta",titulo:"Botón «Escribir» (saludo)",texto:"Hola {cliente}"},{clave:"lista_espera_oferta",para:"clienta",titulo:"Lista de espera: se liberó una hora",texto:`Hola {cliente}, estabas en lista de espera en {nombre_negocio}. Se liberó una hora:
+Si no puedes asistir, avísanos por aquí. ¡Te esperamos! ✨`},{clave:"cumpleanos",para:"clienta",titulo:"Felicitación de cumpleaños",texto:"¡Feliz cumpleaños, {cliente}! 🎂 En {nombre_negocio} queremos celebrarlo contigo: {premio} {frase}"},{clave:"saludo",para:"clienta",titulo:"Botón «Escribir» (saludo)",texto:"Hola {cliente}"},{clave:"pedir_valoracion",para:"clienta",titulo:"Pedir valoración de la visita",texto:`Hola {cliente} 💖 Gracias por visitar {nombre_negocio}.
+
+¿Cómo estuvo tu visita del {fecha}?
+Entra aquí y déjanos tus estrellas ⭐
+{enlace}`},{clave:"lista_espera_oferta",para:"clienta",titulo:"Lista de espera: se liberó una hora",texto:`Hola {cliente}, estabas en lista de espera en {nombre_negocio}. Se liberó una hora:
 
 📅 {fecha}
 ⏰ {hora}
