@@ -72,7 +72,15 @@ ${CITA}
 
 {datos_pago}
 
-¡Gracias por elegirnos! 💖`},{clave:"pago_confirmado",para:"clienta",titulo:"Pago recibido, cita confirmada",texto:`*{nombre_negocio} - Cita Confirmada*
+¡Gracias por elegirnos! 💖`},{clave:"recordar_pago",para:"clienta",titulo:"Recordar pago pendiente",texto:`⏳ *{nombre_negocio} - Pago pendiente*
+
+Hola *{cliente}*, te recordamos que tu cita está pendiente de pago.
+
+${CITA}
+
+{datos_pago}
+
+Cuando recibamos tu pago, tu cita quedará reservada. 💖`},{clave:"pago_confirmado",para:"clienta",titulo:"Pago recibido, cita confirmada",texto:`*{nombre_negocio} - Cita Confirmada*
 
 Hola *{cliente}*, tu cita ha sido CONFIRMADA.
 
