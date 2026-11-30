@@ -673,6 +673,9 @@
         mensaje.textContent = window.t('✅ Bienvenida, {nombre}...', { nombre: negocio.nombre });
 
         var puedeAbrirPanel = esConfiguradoTrue(negocio.configurado) && await negocioTieneBaseMinima(negocio.id);
+        // Salvo quien aún va a configurar su salón: con esta sesión, al terminar, ve su código
+        // LR Pro Line sin escribir la contraseña otra vez (utils/tienda-lr.js).
+        if (!puedeAbrirPanel) sessionStorage.setItem('tiendaLRAlta', datosPanel.token);
 
         setTimeout(function() {
           var slugDestino = encodeURIComponent(negocio.slug);
