@@ -181,6 +181,13 @@
         #soporte-rservas-boton { left: 16px !important; right: auto !important; bottom: calc(env(safe-area-inset-bottom, 0px) + 92px) !important; }
         /* Los avisos que salían abajo en el centro taparían la barra: suben por encima. */
         #toast-update-admin, #rservas-push-card { bottom: calc(env(safe-area-inset-bottom, 0px) + 100px) !important; }
+        /* Logo LR Pro Line que da vueltas como una moneda: dos caras para que nunca se lea al revés. */
+        .lr-moneda { width: 64px; height: 64px; perspective: 400px; }
+        .lr-moneda > span { display: block; position: relative; width: 100%; height: 100%; transform-style: preserve-3d; animation: lr-vuelta 3.5s ease-in-out infinite; }
+        .lr-moneda img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 4px; border-radius: 50%; background: #fff; border: 2px solid #111; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+        .lr-moneda img + img { transform: rotateY(180deg); }
+        @keyframes lr-vuelta { 0%, 25% { transform: rotateY(0); } 100% { transform: rotateY(360deg); } }
+        @media (prefers-reduced-motion: reduce) { .lr-moneda > span { animation: none; } }
     </style>
     <script src="utils/soporte.js?v=20261103-flotantes1"></script>
     <script src="utils/roma-asistente.js?v=20261104-roma2"></script>
@@ -207,7 +214,7 @@
     <script src="compiled/components/admin/RotacionPanel.js?v=20261128-rota1"></script>
     <script src="compiled/components/admin/ListaEsperaPanel.js?v=20261126-clientas1"></script>
     <script src="compiled/components/admin/ClientasNuevasPanel.js?v=20261012-bienvenida2"></script>
-    <script src="compiled/admin-app.js?v=20261130-espacio1"></script>
+    <script src="compiled/admin-app.js?v=20261202-logolr1"></script>
 
     <script>
         (function() {
