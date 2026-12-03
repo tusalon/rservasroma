@@ -80,7 +80,25 @@ ${CITA}
 
 {datos_pago}
 
-Cuando recibamos tu pago, tu cita quedará reservada. 💖`},{clave:"pago_confirmado",para:"clienta",titulo:"Pago recibido, cita confirmada",texto:`*{nombre_negocio} - Cita Confirmada*
+Cuando recibamos tu pago, tu cita quedará reservada. 💖`},{clave:"pago_ultimo_aviso",para:"clienta",titulo:"Último aviso de pago",texto:`⚠️ *{nombre_negocio} - Último aviso*
+
+Hola *{cliente}*, todavía no tenemos tu pago y tu cita puede quedar libre.
+
+${CITA}
+
+{datos_pago}
+
+Si ya pagaste, envíanos el comprobante por aquí. 💖`},{clave:"pedir_comprobante",para:"clienta",titulo:"Pedir comprobante de pago",texto:`🧾 *{nombre_negocio} - Comprobante*
+
+Hola *{cliente}*, para confirmar tu cita envíanos por aquí el comprobante de tu pago.
+
+${CITA}
+
+¡Gracias! 💖`},{clave:"pedir_detalles",para:"clienta",titulo:"Pedir foto o detalles del pedido",texto:`📷 *{nombre_negocio} - Tu pedido*
+
+Hola *{cliente}*, estamos valorando tu pedido. ¿Nos envías por aquí una foto o más detalles de lo que quieres?
+
+${CITA}`},{clave:"pago_confirmado",para:"clienta",titulo:"Pago recibido, cita confirmada",texto:`*{nombre_negocio} - Cita Confirmada*
 
 Hola *{cliente}*, tu cita ha sido CONFIRMADA.
 
