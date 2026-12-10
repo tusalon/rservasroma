@@ -33,7 +33,7 @@ ${QUIEN}
 💵 *Total estimado:* {total}
 🎨 *Decoración:* {nota}
 
-Quedo pendiente del total y el anticipo. 💖`},{clave:"coordinar_anticipo",para:"salon",titulo:"Quiero enviar el anticipo",texto:"Hola! Reservé {servicio} para el {fecha} a las {hora} y quiero enviar el anticipo."},{clave:"cancelacion_salon",para:"salon",titulo:"La clienta cancela",texto:`❌ *CANCELACIÓN - {nombre_negocio}*
+Quedo pendiente del total y el anticipo. 💖`},{clave:"coordinar_anticipo",para:"salon",titulo:"Quiero enviar el anticipo",texto:"Hola! Reservé {servicio} para el {fecha} a las {hora} y quiero enviar el anticipo."},{clave:"cancelacion_salon",para:"salon",titulo:"El cliente cancela",texto:`❌ *CANCELACIÓN - {nombre_negocio}*
 
 ${QUIEN}
 ✨ *Servicio:* {servicio}
@@ -41,7 +41,7 @@ ${QUIEN}
 ⏰ *Hora:* {hora}
 👩‍🎨 *Profesional:* {profesional}
 
-El cliente canceló su cita.`},{clave:"reprogramacion_salon",para:"salon",titulo:"La clienta cambia día u hora",texto:`🔄 *CITA REPROGRAMADA - {nombre_negocio}*
+El cliente canceló su cita.`},{clave:"reprogramacion_salon",para:"salon",titulo:"El cliente cambia día u hora",texto:`🔄 *CITA REPROGRAMADA - {nombre_negocio}*
 
 ${QUIEN}
 ✨ *Servicio:* {servicio}
@@ -49,7 +49,7 @@ ${QUIEN}
 
 ${CAMBIO}
 
-La clienta reprogramó su cita desde la app.`},{clave:"consulta",para:"salon",titulo:"Consulta (botón de WhatsApp)",texto:"Hola! Quiero consultar sobre turnos en {nombre_negocio}"},{clave:"servicio_no_disponible",para:"salon",titulo:"Servicio que no aparece en la app",texto:'Hola! Quiero reservar "{servicio}" pero no aparece disponible en la app ✨'},{clave:"solicitud_anticipo_panel",para:"clienta",titulo:"Pedido de anticipo (cuando agendas tú)",texto:`✨ *{nombre_negocio} - Confirmación de Cita*
+El cliente reprogramó su cita desde la app.`},{clave:"consulta",para:"salon",titulo:"Consulta (botón de WhatsApp)",texto:"Hola! Quiero consultar sobre turnos en {nombre_negocio}"},{clave:"servicio_no_disponible",para:"salon",titulo:"Servicio que no aparece en la app",texto:'Hola! Quiero reservar "{servicio}" pero no aparece disponible en la app ✨'},{clave:"solicitud_anticipo_panel",para:"clienta",titulo:"Pedido de anticipo (cuando agendas tú)",texto:`✨ *{nombre_negocio} - Confirmación de Cita*
 
 ✅ *SOLICITUD DE TURNO REGISTRADA*
 
@@ -156,7 +156,7 @@ Resérvala aquí: {enlace}`},{clave:"lista_espera_reservada",para:"clienta",titu
 ⏰ {hora}
 👩‍🎨 {profesional}
 
-¡Te esperamos!`},{clave:"lista_espera_hueco",para:"clienta",titulo:"Lista de espera: ¿sigue interesada?",texto:"Hola {cliente}, estás en nuestra lista de espera en {nombre_negocio} para {servicio} el {fecha}. ¿Sigues interesada? Si quieres, te busco un hueco."},{clave:"disponibilidad",para:"clienta",titulo:"Compartir disponibilidad",texto:`{titulo} - {nombre_negocio}
+¡Te esperamos!`},{clave:"lista_espera_hueco",para:"clienta",titulo:"Lista de espera: ¿sigue interesado?",texto:"Hola {cliente}, estás en nuestra lista de espera en {nombre_negocio} para {servicio} el {fecha}. ¿Sigues interesada? Si quieres, te busco un hueco."},{clave:"disponibilidad",para:"clienta",titulo:"Compartir disponibilidad",texto:`{titulo} - {nombre_negocio}
 {periodo}
 Profesional: {profesional}
 

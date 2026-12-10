@@ -9,7 +9,7 @@
           // CRÍTICO iOS: el <link rel="manifest"> se crea SOLO por JS y SOLO en
           // no-iOS. Antes el link estaba estático en el HTML y un script lo
           // quitaba en iOS — demasiado tarde: Safari ya lo había leído al
-          // parsearlo, se quedaba con el manifest de clientas (start_url sin
+          // parsearlo, se quedaba con el manifest de clientes (start_url sin
           // slug) y el ícono del panel abría "esperando enlace". Sin link,
           // iOS usa la URL ACTUAL (admin.html?s=slug) como inicio del ícono.
           if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) return;
@@ -18,7 +18,7 @@
           if (!slug) return;
           var nombre = (localStorage.getItem('negocioNombre') || '').trim();
           // Manifest admin servido por el Service Worker (mode=admin): start_url
-          // e id propios del panel, para poder instalar la app de clientas y la
+          // e id propios del panel, para poder instalar la app de clientes y la
           // administrativa del mismo salón sin que una sustituya a la otra.
           var link = document.createElement('link');
           link.rel = 'manifest';
@@ -50,7 +50,7 @@
                 }
             } catch (e) {}
             // El panel registraba el service worker y ya: nunca miraba si había
-            // una versión nueva. La app de clientas sí lo hace desde siempre
+            // una versión nueva. La app de clientes sí lo hace desde siempre
             // (ver index.html), así que el panel se quedaba con el código
             // cacheado durante semanas sin que nadie se enterara — a una
             // profesional de Divine Touch le faltaba "Turnos de mañana" en el
@@ -105,7 +105,7 @@
                         });
                     }).catch(function() {});
 
-                    // A diferencia de la app de clientas, aquí NO se recarga
+                    // A diferencia de la app de clientes, aquí NO se recarga
                     // sola: la dueña puede estar a medio escribir una reserva
                     // manual y perderla. Se le avisa y ella decide cuándo.
                     navigator.serviceWorker.addEventListener('controllerchange', function() {
@@ -131,25 +131,25 @@
     <link href="vendor/lucide/lucide.css" rel="stylesheet">
     <link href="utils/roma-typography.css?v=20260731-tipografia" rel="stylesheet">
     <link href="utils/legacy-ios-fallback.css?v=20260904-bordes1" rel="stylesheet">
-    <script defer src="utils/navidad.js?v=20261124-navidad8"></script>
+    <script defer src="utils/navidad.js?v=20261210-cliente1"></script>
 </head>
 <body class="bg-gray-100">
     <div id="root"></div>
 
     <!-- Scripts - ORDEN CORRECTO -->
     <script src="utils/supabase-config.js?v=20260723-fotos"></script>
-    <script src="utils/config-negocio-master.js?v=20261127-valora1"></script>
-    <script src="utils/i18n.js?v=20261205-foto1"></script>
+    <script src="utils/config-negocio-master.js?v=20261210-cliente1"></script>
+    <script src="utils/i18n.js?v=20261210-cliente1"></script>
     <script src="utils/avisos-panel.js?v=20261103-avisos1"></script>
-    <script src="utils/phone-utils.js?v=20261012-eeuu1"></script>
-    <script src="utils/storage.js?v=20260905-soporte1"></script>
-    <script src="utils/catalogo.js?v=20261103-fase1"></script>
-    <script src="utils/api.js?v=20261127-valora1"></script>
-    <script src="utils/timeLogic.js?v=20261107-fechas1"></script>
+    <script src="utils/phone-utils.js?v=20261210-cliente1"></script>
+    <script src="utils/storage.js?v=20261210-cliente1"></script>
+    <script src="utils/catalogo.js?v=20261210-cliente1"></script>
+    <script src="utils/api.js?v=20261210-cliente1"></script>
+    <script src="utils/timeLogic.js?v=20261210-cliente1"></script>
     <script src="utils/espacios.js?v=20261130-espacio1"></script>
-    <script src="utils/turnos.js?v=20261128-valora2"></script>
-    <script src="utils/auth-clients.js?v=20261007-cumple1"></script>
-    <script src="utils/auth-profesionales.js?v=20260920-telpaislogin1"></script>
+    <script src="utils/turnos.js?v=20261210-cliente1"></script>
+    <script src="utils/auth-clients.js?v=20261210-cliente1"></script>
+    <script src="utils/auth-profesionales.js?v=20261210-cliente1"></script>
     <script src="utils/offline-panel.js?v=20261103-cita2"></script>
     <script>
         (async function() {
@@ -157,24 +157,24 @@
             if (!offline) window.RservasOffline?.syncFromSupabase?.();
         })();
     </script>
-    <script src="utils/servicios.js?v=20261128-anticipo1"></script>
-    <script src="utils/fidelizacion.js?v=20261104-auto1"></script>
-    <script src="utils/verificada.js?v=20261126-clientas1"></script>
+    <script src="utils/servicios.js?v=20261210-cliente1"></script>
+    <script src="utils/fidelizacion.js?v=20261210-cliente1"></script>
+    <script src="utils/verificada.js?v=20261210-cliente1"></script>
     <script src="utils/especialidad.js?v=20261204-esp1"></script>
-    <script src="utils/cumpleanos.js?v=20261007-cumple1"></script>
-    <script src="utils/panel-sesion.js?v=20261129-tiendalr1"></script>
+    <script src="utils/cumpleanos.js?v=20261210-cliente1"></script>
+    <script src="utils/panel-sesion.js?v=20261210-cliente1"></script>
     <script src="utils/tienda-lr.js?v=20261210-sinlag1"></script>
-    <script src="utils/ficha-clienta.js?v=20261019-ficha1"></script>
-    <script src="utils/compartir-servicios.js?v=20261126-clientas1"></script>
+    <script src="utils/ficha-clienta.js?v=20261210-cliente1"></script>
+    <script src="utils/compartir-servicios.js?v=20261210-cliente1"></script>
     <script src="utils/cobro-moneda.js?v=20261010-cobro1"></script>
-    <script src="utils/clientes-conocidos.js?v=20260913-conocidos1"></script>
-    <script src="utils/frases-motivacionales.js?v=20261103-textos1"></script>
+    <script src="utils/clientes-conocidos.js?v=20261210-cliente1"></script>
+    <script src="utils/frases-motivacionales.js?v=20261210-cliente1"></script>
     <script src="utils/profesionales.js?v=20261205-foto1"></script>
-    <script src="utils/config.js?v=20261128-rota1"></script>
-    <script src="utils/mensajes-whatsapp.js?v=20261203-wamenu1"></script>
-    <script src="utils/bienvenida.js?v=20261108-mensaje2"></script>
-    <script src="utils/whatsapp-helper.js?v=20261203-wamenu1"></script>
-    <script src="utils/lista-espera.js?v=20261107-espera2"></script>
+    <script src="utils/config.js?v=20261210-cliente1"></script>
+    <script src="utils/mensajes-whatsapp.js?v=20261210-cliente1"></script>
+    <script src="utils/bienvenida.js?v=20261210-cliente1"></script>
+    <script src="utils/whatsapp-helper.js?v=20261210-cliente1"></script>
+    <script src="utils/lista-espera.js?v=20261210-cliente1"></script>
     <script>window.SOPORTE_ORIGEN = 'panel';</script>
     <style>
         /* La barra de secciones ocupa el borde de abajo: soporte pasa a la izquierda
@@ -190,33 +190,33 @@
         @keyframes lr-vuelta { 0%, 25% { transform: rotateY(0); } 100% { transform: rotateY(360deg); } }
         @media (prefers-reduced-motion: reduce) { .lr-moneda > span { animation: none; } }
     </style>
-    <script src="utils/soporte.js?v=20261103-flotantes1"></script>
-    <script src="utils/roma-asistente.js?v=20261104-roma2"></script>
-    <script src="utils/suscripcion.js?v=20260904-recordar1"></script>
+    <script src="utils/soporte.js?v=20261210-cliente1"></script>
+    <script src="utils/roma-asistente.js?v=20261210-cliente1"></script>
+    <script src="utils/suscripcion.js?v=20261210-cliente1"></script>
     <script src="utils/push-config.js?v=20260717-push-activo"></script>
-    <script src="utils/push-notifications.js?v=20261104-roma2"></script>
+    <script src="utils/push-notifications.js?v=20261210-cliente1"></script>
     <script src="utils/native-push-notifications.js?v=20260722-platform-v4"></script>
 
     <!-- Componentes admin (JSX pre-compilado en compiled/ — ver scripts/build-jsx.sh) -->
-    <script src="compiled/components/AnadirServicioTurno.js?v=20261103-cita2"></script>
-    <script src="compiled/components/CambiarServiciosTurno.js?v=20261113-reprogramar1"></script>
+    <script src="compiled/components/AnadirServicioTurno.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/CambiarServiciosTurno.js?v=20261210-cliente1"></script>
     <script src="compiled/components/admin/ConfigPanel.js?v=20261128-rota1"></script>
     <script src="compiled/components/admin/EspaciosPanel.js?v=20261130-espacio1"></script>
     <script src="compiled/components/admin/RomaHubActivacion.js?v=20260731-marca"></script>
     <script src="compiled/components/admin/AsistenteRoma.js?v=20261104-roma2"></script>
-    <script src="compiled/components/admin/ImportarServicios.js?v=20260723-jsx1"></script>
-    <script src="compiled/components/admin/ServiciosPanelCategorias.js?v=20261205-foto1"></script>
-    <script src="compiled/components/admin/FichaClientaPanel.js?v=20261103-avisos1"></script>
-    <script src="compiled/components/admin/CatalogoPanel.js?v=20261104-roma2"></script>
-    <script src="compiled/components/admin/ProfesionalesPanel.js?v=20261205-foto1"></script>
-    <script src="compiled/components/admin/EditorSemana.js?v=20261113-horarios2"></script>
-    <script src="compiled/components/admin/HorariosPorDiaPanel.js?v=20261113-horarios2"></script>
-    <script src="compiled/components/admin/HorariosExcepcionPanel.js?v=20261128-rota1"></script>
-    <script src="compiled/components/admin/RotacionPanel.js?v=20261128-rota1"></script>
-    <script src="compiled/components/admin/ListaEsperaPanel.js?v=20261126-clientas1"></script>
-    <script src="compiled/components/admin/ClientasNuevasPanel.js?v=20261012-bienvenida2"></script>
-    <script src="compiled/components/admin/ElegirEspecialidad.js?v=20261204-esp1"></script>
-    <script src="compiled/admin-app.js?v=20261205-foto1"></script>
+    <script src="compiled/components/admin/ImportarServicios.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/ServiciosPanelCategorias.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/FichaClientaPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/CatalogoPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/ProfesionalesPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/EditorSemana.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/HorariosPorDiaPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/HorariosExcepcionPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/RotacionPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/ListaEsperaPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/ClientasNuevasPanel.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/ElegirEspecialidad.js?v=20261210-cliente1"></script>
+    <script src="compiled/admin-app.js?v=20261210-cliente2"></script>
 
     <script>
         (function() {

@@ -68,7 +68,7 @@ console.log("push-notifications.js cargado"),window.RSERVAS_PUSH_PUBLIC_KEY=wind
                 }
                 /* Abajo, junto al botón de soporte y por encima de la barra de secciones
                    del panel: arriba a la derecha tapaba "Actualizar / Salir / ES". Con los
-                   avisos ya activos se oculta, como en la app de clientas. */
+                   avisos ya activos se oculta, como en la app de clientes. */
                 #rservas-push-indicator {
                     position: fixed;
                     bottom: calc(env(safe-area-inset-bottom, 0px) + 92px);

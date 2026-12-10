@@ -6,7 +6,7 @@
                     ${tr("Tu mensualidad de la app vence el")} <strong>${formatearFecha(fecha)}</strong>.
                 </p>
                 <p style="margin:0 0 18px;font-size:13px;color:#888;line-height:1.5">
-                    ${tr("Si no se registra el pago ese día, el panel se pausa hasta que lo hagas. Tus clientas pueden seguir reservando.")}
+                    ${tr("Si no se registra el pago ese día, el panel se pausa hasta que lo hagas. Tus clientes pueden seguir reservando.")}
                 </p>
                 <button id="rservas-aviso-pagar" style="width:100%;background:#FF1493;color:#fff;border:none;border-radius:12px;padding:13px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit">
                     ${tr("Ya pagué / Quiero pagar")}
@@ -23,7 +23,7 @@
                     ${detalleFecha}
                 </p>
                 <p style="margin:0 0 22px;font-size:14px;color:rgba(255,255,255,.6);line-height:1.55">
-                    ${tr("Para reactivarlo, coordina el pago de tu mensualidad. Tus clientas siguen reservando con normalidad.")}
+                    ${tr("Para reactivarlo, coordina el pago de tu mensualidad. Tus clientes siguen reservando con normalidad.")}
                 </p>
                 <button id="rservas-bloqueo-pagar" style="width:100%;background:#FF1493;color:#fff;border:none;border-radius:12px;padding:15px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit">
                     ${tr("Coordinar mi pago")}

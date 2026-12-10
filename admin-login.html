@@ -295,7 +295,7 @@
       .roma img, .card { animation: none; }
     }
   </style>
-    <script defer src="utils/navidad.js?v=20261124-navidad8"></script>
+    <script defer src="utils/navidad.js?v=20261210-cliente1"></script>
 </head>
 
 <body>
@@ -363,15 +363,15 @@
   <!-- config-negocio-master trae sesionPanelVigente(): esta página necesita saber
        si ya hay sesión viva para saltarse el formulario en vez de volver a pedir
        la clave (la APK arranca siempre por aquí). -->
-  <script src="utils/config-negocio-master.js?v=20261127-valora1"></script>
-  <script src="utils/i18n.js?v=20261205-foto1"></script>
+  <script src="utils/config-negocio-master.js?v=20261210-cliente1"></script>
+  <script src="utils/i18n.js?v=20261210-cliente1"></script>
   <!-- phone-utils normaliza el teléfono del profesional al mismo formato local
        con el que se guardó; auth-profesionales trae loginProfesional(). -->
-  <script src="utils/phone-utils.js?v=20261012-eeuu1"></script>
-  <script src="utils/auth-profesionales.js?v=20260920-telpaislogin1"></script>
+  <script src="utils/phone-utils.js?v=20261210-cliente1"></script>
+  <script src="utils/auth-profesionales.js?v=20261210-cliente1"></script>
   <script src="utils/offline-panel.js?v=20261103-cita2"></script>
   <script>window.SOPORTE_ORIGEN = 'panel';</script>
-  <script src="utils/soporte.js?v=20261103-flotantes1"></script>
+  <script src="utils/soporte.js?v=20261210-cliente1"></script>
   <script>
     (async function() {
       const offline = await window.RservasOffline?.redirectIfOffline?.();
@@ -662,7 +662,7 @@
         localStorage.setItem('negocioId',      negocio.id);
         localStorage.setItem('negocioSlug',    negocio.slug);
         // adminSlug: slug de la SESIÓN admin. Es distinto de negocioSlug,
-        // que también lo pisan las páginas de clientas al visitar cualquier
+        // que también lo pisan las páginas de clientes al visitar cualquier
         // salón (es el "último salón visitado" para restaurar la PWA).
         localStorage.setItem('adminSlug',      negocio.slug);
         localStorage.setItem('negocioNombre',  negocio.nombre);
