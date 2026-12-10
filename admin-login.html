@@ -694,7 +694,14 @@
     // El mismo Service Worker que admin.html e index.html. En Cuba no hay Play
     // Store y muchos telefonos tienen un Chrome viejo, que sin Service Worker
     // no deja instalar la web como app.
-    if ('serviceWorker' in navigator) {
+    if ('serviceWorker' in navigator) if (location.hostname === 'localhost') {
+            // App del panel (APK): los archivos ya vienen dentro. Una copia guardada solo enseña la
+            // versión de antes tras instalar una nueva, así que se borra y no se vuelve a guardar.
+            navigator.serviceWorker.getRegistrations().then(function(rs) { return Promise.all(rs.map(function(r) { return r.unregister(); })); }).then(function() {
+                if (window.caches) caches.keys().then(function(ks) { ks.forEach(function(k) { if (k.indexOf('rservasroma-') === 0) caches.delete(k); }); });
+                if (navigator.serviceWorker.controller && !sessionStorage.getItem('appSinCopias')) { sessionStorage.setItem('appSinCopias', '1'); location.reload(); }
+            }).catch(function() {});
+        } else {
       window.addEventListener('load', function() {
         navigator.serviceWorker.register('sw.js').catch(function() {});
       });

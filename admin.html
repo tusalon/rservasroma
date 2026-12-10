@@ -55,7 +55,14 @@
             // cacheado durante semanas sin que nadie se enterara — a una
             // profesional de Divine Touch le faltaba "Turnos de mañana" en el
             // teléfono aunque llevara días publicado. Mismo mecanismo que allí.
-            if ('serviceWorker' in navigator) {
+            if ('serviceWorker' in navigator && location.hostname === 'localhost') {
+                // App del panel (APK): los archivos ya vienen dentro. Una copia guardada solo enseña la
+                // versión de antes tras instalar una nueva, así que se borra y no se vuelve a guardar.
+                navigator.serviceWorker.getRegistrations().then(function(rs) { return Promise.all(rs.map(function(r) { return r.unregister(); })); }).then(function() {
+                    if (window.caches) caches.keys().then(function(ks) { ks.forEach(function(k) { if (k.indexOf('rservasroma-') === 0) caches.delete(k); }); });
+                    if (navigator.serviceWorker.controller && !sessionStorage.getItem('appSinCopias')) { sessionStorage.setItem('appSinCopias', '1'); location.reload(); }
+                }).catch(function() {});
+            } else if ('serviceWorker' in navigator) {
                 var registroSW = null;
 
                 var avisarActualizacion = function(sw) {
