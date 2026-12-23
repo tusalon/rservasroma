@@ -16,7 +16,7 @@ ${EXTRAS}
 
 ${CALENDARIO}
 
-¡Gracias por elegirnos! 💖`},{clave:"nueva_reserva",para:"salon",titulo:"Solicitud de cita (sin anticipo)",texto:`🎉 *NUEVA RESERVA - {nombre_negocio}*
+¡Gracias por elegirnos! 💖`},{clave:"nueva_reserva",para:"salon",titulo:"Nueva reserva ya confirmada (sin anticipo)",texto:`🎉 *NUEVA RESERVA - {nombre_negocio}*
 
 ${QUIEN}
 ✨ *Servicio:* {servicio} ({duracion} min)
