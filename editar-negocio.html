@@ -35,7 +35,19 @@
     </style>
     <script src="utils/soporte.js?v=20261210-cliente1"></script>
     <script src="utils/config-negocio-master.js?v=20261210-cliente1"></script>
-    <script src="utils/i18n.js?v=20261228-horalibre1"></script>
+    <script src="utils/i18n.js?v=20261228-atras1"></script>
+    <script src="utils/avisos-panel.js?v=20261103-avisos1"></script>
+    <!-- El soporte no tapa campos: se esconde al bajar y vuelve al subir. -->
+    <style>html.bajando #soporte-rservas-boton{visibility:hidden}</style>
+    <script>
+        var ultimoY = 0;
+        window.addEventListener('scroll', function () {
+            var y = window.scrollY;
+            if (Math.abs(y - ultimoY) < 8) return;
+            document.documentElement.classList.toggle('bajando', y > ultimoY && y > 40);
+            ultimoY = y;
+        }, { passive: true });
+    </script>
     <script src="utils/phone-utils.js?v=20261211-brasil1"></script>
     <script src="utils/cuba-geo.js?v=20260725-municipios"></script>
     <script src="utils/cumpleanos.js?v=20261210-cliente1"></script>
@@ -44,7 +56,7 @@
     <script src="utils/lista-espera.js?v=20261210-cliente1"></script>
     <script src="utils/mensajes-whatsapp.js?v=20261223-titulo1"></script>
     <script src="utils/bienvenida.js?v=20261210-cliente1"></script>
-    <script src="compiled/components/admin/EditarNegocio.js?v=20261210-cliente1"></script>
+    <script src="compiled/components/admin/EditarNegocio.js?v=20261228-atras1"></script>
 
     <script>
         // Verificar autenticaciÃ³n
